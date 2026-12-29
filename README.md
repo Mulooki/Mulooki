@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="./assets/portfolio-banner.png" alt="Mulooki Samuel Emmanuel: cybersecurity, web development and AI"/>
+<img width="100%" src="./portfolio-banner.png" alt="Mulooki Samuel Emmanuel: cybersecurity, web development and AI"/>
 
-<img width="100%" src="./assets/digital-awakening.gif" alt="Animated banner: Digital Awakening"/>
+<img width="100%" src="./digital-awakening.gif" alt="Animated banner: Digital Awakening"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&pause=900&color=50C8FF&center=true&vCenter=true&width=700&lines=FOUNDER+OF+MALACHI+PRINTING+SOLUTIONS;CYBERSECURITY+%26+DIGITAL+FORENSICS+STUDENT;WEB+DEVELOPER+%C2%B7+CONTENT+CREATOR" alt="Animated introduction"/>
 
